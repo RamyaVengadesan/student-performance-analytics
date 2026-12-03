@@ -108,7 +108,7 @@ Python, Pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, SQL (SQLite), E
 ## Author
 
 **Ramya Vengadesan**
-GitHub: add your profile link · LinkedIn: add your profile link
+GitHub: [RamyaVengadesan](https://github.com/RamyaVengadesan) · LinkedIn: [Ramya Vengadesan](https://www.linkedin.com/in/ramya-vengadesan-45b98224a)
 
 ## Licence and credits
 
